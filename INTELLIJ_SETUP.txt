@@ -1,0 +1,18 @@
+INTELLIJ IDEA SETUP
+
+1. Extract the ZIP file to a folder.
+2. Open IntelliJ IDEA -> File -> Open, then select the project's pom.xml (or extracted project folder).
+3. Choose Open as Project and allow Maven to import dependencies.
+4. Make sure Project SDK is JDK 17 or newer.
+5. Wait for Maven to download Princeton algs4. The first build needs internet access.
+6. Open src/main/java/hospital/Main.java and click the green Run icon.
+7. Keep the working directory set to the project root so data/patients.csv is found.
+8. Run menu option 6 for the Priority Queue vs FIFO comparison and option 7 for timings.
+
+BEFORE SUBMISSION
+- Read and understand every Java class.
+- Run the application and all manual tests.
+- Add your own screenshots and measured performance averages to the report.
+- Add your name and your own GitHub repository URL.
+- Commit your work regularly to your individual GitHub repository.
+- ZIP the completed project and upload it to OneDrive; submit the shareable OneDrive link through the professor's Microsoft Form.
