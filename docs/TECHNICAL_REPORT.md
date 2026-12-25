@@ -5,7 +5,7 @@
 **Academic year:** 2026/2027  
 **Instructor:** Asst. Prof. Dr. Afan Hasan  
 **Project:** Suggested Project 5 – Hospital Patient Priority Management System  
-**GitHub Repository:** [Insert your GitHub URL]
+**GitHub Repository:** [**GitHub Repository:** https://github.com/alarasulani/HospitalPriorityProject]
 
 ## 1. Introduction and project objectives
 
